@@ -4,7 +4,7 @@ namespace GestionProductos.Api.Servicios;
 
 public class ProductoServicio : IProductoServicio
 {
-    public const decimal TasaIgv = 0.18m;
+    public const decimal TasaIgv = 0.19m;
     private readonly List<Producto> _productos = [];
     private readonly object _candado = new();
     private int _siguienteId = 1;
